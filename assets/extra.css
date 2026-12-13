@@ -1,0 +1,4 @@
+.card .tag{color:var(--accent,#ff7c00);font-weight:500}
+.card video{max-width:100%;border-radius:10px}
+.result-note{text-align:center;opacity:.7;margin:1em 0}
+.postnav{display:flex;justify-content:space-between;margin:1.5em 0}
